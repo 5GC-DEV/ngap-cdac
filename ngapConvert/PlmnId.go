@@ -8,9 +8,9 @@ import (
 	"encoding/hex"
 	"strings"
 
-	"github.com/5GC-DEV/ngap-cdac/logger"
-	"github.com/5GC-DEV/ngap-cdac/ngapType"
 	"github.com/5GC-DEV/openapi-cdac/models"
+	"github.com/omec-project/ngap/v2/logger"
+	"github.com/omec-project/ngap/v2/ngapType"
 )
 
 func PlmnIdToModels(ngapPlmnId ngapType.PLMNIdentity) (modelsPlmnid models.PlmnId) {
