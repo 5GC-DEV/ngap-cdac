@@ -8,7 +8,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/5GC-DEV/ngap-cdac/logger"
+	"github.com/5GC-DEV/ngap-cdac/v2/logger"
 )
 
 func UEAmbrToInt64(modelAmbr string) int64 {
