@@ -1,4 +1,4 @@
-module github.com/omec-project/ngap/v2
+module github.com/5GC-DEV/ngap-cdac/v2
 
 go 1.26.0
 
